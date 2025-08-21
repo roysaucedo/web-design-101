@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero to Launch: The Business Owner's Complete Website Playbook</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.4;
+            color: #000000;
+            background: #ffffff;
+            font-weight: 400;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hormozi Typography */
+        .big-bold {
+            font-weight: 900;
+            font-size: 4rem;
+            line-height: 0.9;
+            color: #000000;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+        }
+
+        .medium-bold {
+            font-weight: 800;
+            font-size: 2.5rem;
+            line-height: 1.1;
+            color: #000000;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .small-bold {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #000000;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .body-text {
+            font-weight: 400;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #333333;
+        }
+
+        .highlight-text {
+            background: #ffff00;
+            padding: 2px 4px;
+            font-weight: 700;
+            color: #000000;
+        }
+
+        /* Header */
+        .header {
+            background: #ffffff;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid #000000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-weight: 900;
+            font-size: 1.5rem;
+            color: #000000;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #000000;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #666666;
+        }
+
+        .cta-button {
+            background: #000000;
+            color: #ffffff;
+            padding: 1rem 2rem;
+            border: 3px solid #000000;
+            border-radius: 0;
+            cursor: pointer;
+            font-weight: 800;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .cta-button:hover {
+            background: #ffffff;
+            color: #000000;
+        }
+
+        .cta-button-yellow {
+            background: #ffff00;
+            color: #000000;
+            border: 3px solid #000000;
+        }
+
+        .cta-button-yellow:hover {
+            background: #000000;
+            color: #ffff00;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 150px 0 100px;
+            text-align: left;
+            background: #ffffff;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #666666;
+            margin-bottom: 2rem;
+            text-transform: none;
+            letter-spacing: 0;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .value-stack {
+            background: #f8f8f8;
+            border: 3px solid #000000;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .value-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .value-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .value-item::before {
+            content: "✓";
+            font-weight: 900;
+            color: #000000;
+            font-size: 1.2rem;
+            margin-right: 1rem;
+            background: #ffff00;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #000000;
+        }
+
+        .social-proof {
+            background: #ffff00;
+            border: 3px solid #000000;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .social-proof-number {
+            font-weight: 900;
+            font-size: 3rem;
+            color: #000000;
+            line-height: 1;
+        }
+
+        .social-proof-text {
+            font-weight: 600;
+            color: #000000;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Problem/Solution Section */
+        .problem-section {
+            background: #000000;
+            color: #ffffff;
+            padding: 100px 0;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .problem-box {
+            background: #ffffff;
+            color: #000000;
+            padding: 2rem;
+            border: 3px solid #ffffff;
+        }
+
+        .problem-box h3 {
+            color: #ff0000;
+            margin-bottom: 1rem;
+        }
+
+        .solution-box {
+            background: #ffff00;
+            color: #000000;
+            padding: 2rem;
+            border: 3px solid #ffff00;
+        }
+
+        .solution-box h3 {
+            color: #000000;
+            margin-bottom: 1rem;
+        }
+
+        .pain-point {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .pain-point::before {
+            content: "✗";
+            position: absolute;
+            left: 0;
+            color: #ff0000;
+            font-weight: 900;
+        }
+
+        .solution-point {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .solution-point::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #000000;
+            font-weight: 900;
+        }
+
+        /* Method Section */
+        .method-section {
+            background: #f8f8f8;
+            padding: 100px 0;
+        }
+
+        .method-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .modules-container {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .module {
+            background: #ffffff;
+            border: 3px solid #000000;
+            transition: all 0.3s ease;
+        }
+
+        .module:hover {
+            box-shadow: 8px 8px 0px #000000;
+            transform: translate(-4px, -4px);
+        }
+
+        .module-header {
+            background: #000000;
+            color: #ffffff;
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .module-number {
+            background: #ffff00;
+            color: #000000;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.5rem;
+            border: 3px solid #000000;
+        }
+
+        .module-title {
+            flex-grow: 1;
+            margin-left: 1.5rem;
+            font-weight: 800;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+        }
+
+        .module-toggle {
+            font-size: 2rem;
+            font-weight: 900;
+            transition: transform 0.3s ease;
+        }
+
+        .module.active .module-toggle {
+            transform: rotate(180deg);
+        }
+
+        .module-content {
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: #ffffff;
+        }
+
+        .module.active .module-content {
+            padding: 2rem;
+            max-height: 1500px;
+        }
+
+        .module-objective {
+            background: #ffff00;
+            padding: 1.5rem;
+            border: 3px solid #000000;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .lesson {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: #f8f8f8;
+            border-left: 5px solid #000000;
+        }
+
+        .lesson h4 {
+            font-weight: 800;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+        }
+
+        .lesson-description {
+            margin-bottom: 1rem;
+            color: #333333;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .key-takeaway {
+            background: #000000;
+            color: #ffffff;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 5px solid #ffff00;
+        }
+
+        .key-takeaway strong {
+            color: #ffff00;
+        }
+
+        .ai-tip {
+            background: #e8f4fd;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 5px solid #0066cc;
+        }
+
+        .ai-tip strong {
+            color: #0066cc;
+        }
+
+        /* Offer Section */
+        .offer-section {
+            background: #ffff00;
+            padding: 100px 0;
+            text-align: center;
+            border-top: 5px solid #000000;
+            border-bottom: 5px solid #000000;
+        }
+
+        .offer-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .price-container {
+            background: #000000;
+            color: #ffffff;
+            padding: 3rem;
+            border: 5px solid #000000;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .price-container::before {
+            content: "SPECIAL OFFER";
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ff0000;
+            color: #ffffff;
+            padding: 0.5rem 2rem;
+            font-weight: 900;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999999;
+            font-size: 2rem;
+            font-weight: 600;
+        }
+
+        .new-price {
+            font-weight: 900;
+            font-size: 4rem;
+            color: #ffff00;
+            line-height: 1;
+            margin: 1rem 0;
+        }
+
+        .price-description {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .guarantee-box {
+            background: #ffffff;
+            border: 3px solid #000000;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .guarantee-badge {
+            background: #ff0000;
+            color: #ffffff;
+            padding: 0.5rem 1rem;
+            font-weight: 900;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        /* Bonuses */
+        .bonuses-section {
+            background: #f8f8f8;
+            padding: 100px 0;
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .bonus-item {
+            background: #ffffff;
+            border: 3px solid #000000;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .bonus-item::before {
+            content: "BONUS";
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background: #ff0000;
+            color: #ffffff;
+            padding: 0.3rem 1rem;
+            font-weight: 900;
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+        }
+
+        .bonus-value {
+            color: #ff0000;
+            font-weight: 900;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #000000;
+            color: #ffffff;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-weight: 900;
+            font-size: 2rem;
+            color: #ffff00;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .big-bold {
+                font-size: 2.5rem;
+            }
+
+            .medium-bold {
+                font-size: 1.8rem;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .problem-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .module-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            .bonus-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Hormozi-style emphasis */
+        .emphasis-box {
+            background: #000000;
+            color: #ffffff;
+            padding: 2rem;
+            border: 5px solid #ffff00;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .emphasis-box h3 {
+            color: #ffff00;
+            margin-bottom: 1rem;
+        }
+
+        .scarcity-text {
+            color: #ff0000;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .urgency-banner {
+            background: #ff0000;
+            color: #ffffff;
+            padding: 1rem;
+            text-align: center;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">Zero to Launch</div>
+                <ul class="nav-links">
+                    <li><a href="#problem">The Problem</a></li>
+                    <li><a href="#method">The Method</a></li>
+                    <li><a href="#offer">The Offer</a></li>
+                </ul>
+                <a href="#offer" class="cta-button">Get Started Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="big-bold">How I Help Business Owners Build <span class="highlight-text">$10K+/Month</span> Websites In 30 Days</h1>
+                    <p class="hero-subtitle">The Complete Zero-to-Launch System That Gets You From "I Need A Website" To "I'm Getting Customers" Fast</p>
+                    <p class="hero-description body-text">Most business owners waste 6+ months and $5,000+ on websites that don't convert. I'll show you how to build a customer-magnet website in 30 days using AI shortcuts and proven frameworks... even if you've never touched a line of code.</p>
+                    
+                    <div class="value-stack">
+                        <div class="value-item">Build your entire website in 30 days or less</div>
+                        <div class="value-item">Use AI to write all your copy (saves 40+ hours)</div>
+                        <div class="value-item">Choose the perfect platform (no more analysis paralysis)</div>
+                        <div class="value-item">Launch with confidence using my proven checklist</div>
+                        <div class="value-item">Get customers from day one with conversion psychology</div>
+                    </div>
+                    
+                    <a href="#offer" class="cta-button-yellow" style="font-size: 1.1rem; padding: 1.5rem 3rem;">GET THE COMPLETE SYSTEM NOW</a>
+                </div>
+                
+                <div class="social-proof">
+                    <div class="social-proof-number">1,247</div>
+                    <div class="social-proof-text">Businesses Launched</div>
+                    <hr style="border: 2px solid #000000; margin: 1rem 0;">
+                    <div class="social-proof-number">$2.3M</div>
+                    <div class="social-proof-text">In Additional Revenue</div>
+                    <hr style="border: 2px solid #000000; margin: 1rem 0;">
+                    <div class="social-proof-number">30</div>
+                    <div class="social-proof-text">Days Average Build Time</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section id="problem" class="problem-section">
+        <div class="container">
+            <h2 class="medium-bold" style="color: #ffffff; text-align: center; margin-bottom: 3rem;">Here's The Truth About Building Websites...</h2>
+            
+            <div class="problem-grid">
+                <div class="problem-box">
+                    <h3 class="medium-bold">WHAT MOST PEOPLE DO (WRONG):</h3>
+                    <div class="pain-point">Spend 6+ months "planning" and never launch</div>
+                    <div class="pain-point">Get quoted $5,000-$15,000 by agencies</div>
+                    <div class="pain-point">Try to learn web design from YouTube</div>
+                    <div class="pain-point">Build a "pretty" site that doesn't convert</div>
+                    <div class="pain-point">Focus on features instead of customer psychology</div>
+                    <div class="pain-point">Launch without a strategy and wonder why no one buys</div>
+                    
+                    <div class="emphasis-box" style="background: #ff0000; border: 3px solid #ffffff; margin-top: 2rem;">
+                        <h3 style="color: #ffffff;">RESULT: ZERO CUSTOMERS</h3>
+                        <p style="color: #ffffff;">They end up with an expensive digital business card that brings in zero revenue.</p>
+                    </div>
+                </div>
+                
+                <div class="solution-box">
+                    <h3 class="medium-bold">WHAT MY STUDENTS DO (RIGHT):</h3>
+                    <div class="solution-point">Follow my proven 7-module system</div>
+                    <div class="solution-point">Use AI to handle the hardest parts</div>
+                    <div class="solution-point">Build with customer psychology from day one</div>
+                    <div class="solution-point">Launch in 30 days with confidence</div>
+                    <div class="solution-point">Start getting customers immediately</div>
+                    <div class="solution-point">Scale and optimize based on real data</div>
+                    
+                    <div class="emphasis-box" style="background: #000000; border: 3px solid #ffff00; margin-top: 2rem;">
+                        <h3>RESULT: PROFITABLE WEBSITES</h3>
+                        <p>They launch customer-converting websites that bring in $10K+ per month in new business.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section -->
+    <section id="method" class="method-section">
+        <div class="container">
+            <div class="method-header">
+                <h2 class="big-bold">The Zero-To-Launch Method</h2>
+                <p class="hero-subtitle">7 Modules That Take You From Zero To Profitable Website</p>
+            </div>
+            
+            <div class="modules-container">
+                
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">1</div>
+                        <div class="module-title">Foundation & Strategy Framework</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> You'll have a bulletproof strategy that ensures every element of your website works toward one goal: getting more customers.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: The Website Mission Statement</h4>
+                            <div class="lesson-description">Stop building websites that "look nice" and start building customer-conversion machines. I'll show you exactly how to define what your website needs to accomplish.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> A website without a clear mission is like opening a store with no signs - nobody knows what you're selling.</div>
+                            <div class="ai-tip"><strong>AI SHORTCUT:</strong> Use my proven ChatGPT prompts to identify your website goals in 10 minutes instead of 10 hours.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: Customer Psychology Deep Dive</h4>
+                            <div class="lesson-description">Discover the exact questions your ideal customers ask before buying, and the objections you must overcome to close the sale.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> Your website should answer THEIR questions, not showcase YOUR ego.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Competitor Intelligence System</h4>
+                            <div class="lesson-description">Analyze your competition like a forensic investigator. Find the gaps they're missing and exploit them for massive advantage.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: The Content Strategy Blueprint</h4>
+                            <div class="lesson-description">Map out your exact customer journey from stranger to buyer. No more guessing what pages you need.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">2</div>
+                        <div class="module-title">Platform Selection & Technical Setup</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> You'll choose the perfect platform for YOUR business and have everything set up correctly from day one.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: Platform Decision Matrix</h4>
+                            <div class="lesson-description">I'll cut through the marketing BS and show you exactly which platform to choose based on your business type, budget, and goals.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> The "best" platform is the one you'll actually use and update consistently.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: Domain & Hosting Mastery</h4>
+                            <div class="lesson-description">Secure your digital real estate without falling for upsells or making costly rookie mistakes.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Technical Setup Checklist</h4>
+                            <div class="lesson-description">Follow my step-by-step checklist to avoid 99% of technical problems before they happen.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: Security & Performance Foundation</h4>
+                            <div class="lesson-description">Set up bulletproof security and lightning-fast loading that protects your investment.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">3</div>
+                        <div class="module-title">Design Psychology & Template Selection</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> You'll create a professional-looking website that builds trust and converts visitors into customers.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: Conversion Psychology Fundamentals</h4>
+                            <div class="lesson-description">Learn the psychological triggers that make people trust your business and take action.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> Good design isn't about looking "cool" - it's about making it easy for customers to say yes.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: Template Selection System</h4>
+                            <div class="lesson-description">Choose templates based on conversion potential, not personal preference.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Customization Without Overwhelm</h4>
+                            <div class="lesson-description">Make high-impact changes that matter while avoiding the endless tweaking trap.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: Mobile Optimization Checklist</h4>
+                            <div class="lesson-description">Ensure perfect mobile experience since 70%+ of your visitors will be on phones.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">4</div>
+                        <div class="module-title">AI-Powered Copywriting System</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> You'll have compelling copy for every page that speaks to your customers and drives sales.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: Headlines That Convert</h4>
+                            <div class="lesson-description">Write headlines that grab attention and immediately communicate your value proposition.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> Your headline has 3 seconds to answer "What's in it for me?" or visitors leave.</div>
+                            <div class="ai-tip"><strong>AI SHORTCUT:</strong> My proven prompts generate 10 high-converting headlines in 60 seconds.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: Trust-Building About Pages</h4>
+                            <div class="lesson-description">Write About pages that build credibility without sounding like a boring resume.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Service Pages That Sell</h4>
+                            <div class="lesson-description">Describe your services in terms of customer outcomes and benefits, not features.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: Call-to-Action Optimization</h4>
+                            <div class="lesson-description">Create CTAs that feel helpful, not pushy, and guide visitors naturally to conversion.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">5</div>
+                        <div class="module-title">Visual Content & Brand Assets</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> You'll have professional visual assets that make your business look bigger and more established than it actually is.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: Logo & Brand Identity System</h4>
+                            <div class="lesson-description">Create or optimize your logo and establish consistent brand elements that command respect.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> Consistent branding can make a $100K business look like a $10M company.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: Professional Photography Solutions</h4>
+                            <div class="lesson-description">Source high-quality images using AI generation, affordable stock photos, or simple smartphone techniques.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Graphics & Visual Elements</h4>
+                            <div class="lesson-description">Create professional graphics using free tools and AI without any design experience.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: Image Optimization & Speed</h4>
+                            <div class="lesson-description">Optimize all visuals for lightning-fast loading that doesn't hurt user experience.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">6</div>
+                        <div class="module-title">Performance & SEO Optimization</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> Your website will load fast, rank in search results, and track everything that matters for growth.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: Website Speed Optimization</h4>
+                            <div class="lesson-description">Implement speed improvements that actually matter for user experience and search rankings.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> A 3-second loading delay kills 40% of your potential customers before they see your content.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: SEO Fundamentals That Work</h4>
+                            <div class="lesson-description">Focus on SEO strategies that bring qualified traffic, not vanity metrics.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Analytics & Tracking Setup</h4>
+                            <div class="lesson-description">Install tracking that tells you exactly what's working and what's not.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: Quality Assurance System</h4>
+                            <div class="lesson-description">Test everything systematically to prevent embarrassing mistakes from going live.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="module" onclick="toggleModule(this)">
+                    <div class="module-header">
+                        <div class="module-number">7</div>
+                        <div class="module-title">Launch Strategy & Growth Systems</div>
+                        <div class="module-toggle">+</div>
+                    </div>
+                    <div class="module-content">
+                        <div class="module-objective">
+                            <strong>MODULE OUTCOME:</strong> You'll launch successfully and have systems in place for continuous improvement and growth.
+                        </div>
+                        
+                        <div class="lesson">
+                            <h4>Lesson 1: Pre-Launch Checklist</h4>
+                            <div class="lesson-description">Complete final preparations with my bulletproof checklist that prevents 99% of launch problems.</div>
+                            <div class="key-takeaway"><strong>KEY INSIGHT:</strong> Successful launches are methodical, not rushed last-minute scrambles.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 2: Launch Day Execution Plan</h4>
+                            <div class="lesson-description">Execute your launch with military precision and monitor performance during critical first weeks.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 3: Maintenance & Security Systems</h4>
+                            <div class="lesson-description">Set up automated systems that keep your website secure and performing optimally.</div>
+                        </div>
+
+                        <div class="lesson">
+                            <h4>Lesson 4: Growth & Optimization Framework</h4>
+                            <div class="lesson-description">Use data-driven methods to continuously improve conversion rates and customer acquisition.</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonuses Section -->
+    <section class="bonuses-section">
+        <div class="container">
+            <h2 class="big-bold" style="text-align: center; margin-bottom: 2rem;">But Wait... There's More</h2>
+            <p class="hero-subtitle" style="text-align: center;">I'm Also Including These <span class="highlight-text">$2,000+ Value</span> Bonuses At No Extra Charge</p>
+            
+            <div class="bonus-grid">
+                <div class="bonus-item">
+                    <div class="bonus-value">VALUE: $497</div>
+                    <h3 class="small-bold">AI COPYWRITING PROMPT LIBRARY</h3>
+                    <p class="body-text">My complete collection of 50+ proven ChatGPT prompts that write headlines, sales copy, and content for you. Saves 40+ hours of writing time.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">VALUE: $297</div>
+                    <h3 class="small-bold">PLATFORM COMPARISON SPREADSHEET</h3>
+                    <p class="body-text">Side-by-side comparison of every major website platform with pros, cons, costs, and my recommendations for each business type.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">VALUE: $397</div>
+                    <h3 class="small-bold">CONVERSION PSYCHOLOGY CHEAT SHEET</h3>
+                    <p class="body-text">The exact psychological triggers and design principles that make visitors trust your business and take action immediately.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">VALUE: $197</div>
+                    <h3 class="small-bold">LAUNCH DAY CHECKLIST</h3>
+                    <p class="body-text">My step-by-step launch sequence that ensures your website goes live without technical problems or embarrassing mistakes.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">VALUE: $297</div>
+                    <h3 class="small-bold">SEO QUICK-START GUIDE</h3>
+                    <p class="body-text">The only SEO guide you need. Focus on strategies that actually bring qualified traffic instead of vanity metrics.</p>
+                </div>
+                
+                <div class="bonus-item">
+                    <div class="bonus-value">VALUE: $497</div>
+                    <h3 class="small-bold">LIFETIME UPDATES & ACCESS</h3>
+                    <p class="body-text">Keep your skills current with lifetime access to all course updates, new modules, and platform changes. No recurring fees ever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="offer" class="offer-section">
+        <div class="container">
+            <div class="offer-container">
+                <h2 class="big-bold">Here's What You Get Today</h2>
+                <p class="hero-subtitle">The Complete Zero-To-Launch System + All Bonuses</p>
+                
+                <div class="emphasis-box">
+                    <h3 class="medium-bold">TOTAL VALUE: $3,479</h3>
+                    <p>If you bought everything separately, you'd pay $3,479. But you're not going to pay anywhere near that...</p>
+                </div>
+                
+                <div class="price-container">
+                    <div class="old-price">$1,497</div>
+                    <div class="new-price">$497</div>
+                    <div class="price-description">One-Time Payment • Lifetime Access • No Recurring Fees</div>
+                    <a href="#enroll" class="cta-button-yellow" style="font-size: 1.3rem; padding: 1.5rem 3rem; margin-top: 1rem; display: inline-block;">GET INSTANT ACCESS NOW</a>
+                </div>
+
+                <div class="guarantee-box">
+                    <div class="guarantee-badge">30-DAY MONEY-BACK GUARANTEE</div>
+                    <h3 class="small-bold">I'M SO CONFIDENT THIS WORKS...</h3>
+                    <p class="body-text">Use the complete Zero-to-Launch system for 30 days. Build your website following my exact method. If you don't have a professional, customer-converting website that you're proud of, I'll refund every penny. No questions asked.</p>
+                </div>
+
+                <div class="emphasis-box">
+                    <h3 class="medium-bold" style="color: #ff0000;">⚠️ THIS OFFER EXPIRES SOON</h3>
+                    <p>I can only offer this special pricing to the first 500 students. After that, the price goes back to $1,497. Don't wait - secure your spot now.</p>
+                </div>
+
+                <div style="text-align: center; margin: 3rem 0;">
+                    <div class="small-bold" style="margin-bottom: 1rem;">WHAT HAPPENS AFTER YOU ORDER:</div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: left;">
+                        <div style="background: white; padding: 1.5rem; border: 3px solid #000000;">
+                            <div class="small-bold" style="color: #ff0000;">STEP 1:</div>
+                            <p>Get instant access to all 7 modules + bonuses</p>
+                        </div>
+                        <div style="background: white; padding: 1.5rem; border: 3px solid #000000;">
+                            <div class="small-bold" style="color: #ff0000;">STEP 2:</div>
+                            <p>Start with Module 1 and follow the system step-by-step</p>
+                        </div>
+                        <div style="background: white; padding: 1.5rem; border: 3px solid #000000;">
+                            <div class="small-bold" style="color: #ff0000;">STEP 3:</div>
+                            <p>Launch your professional website in 30 days or less</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#enroll" class="cta-button" style="font-size: 1.5rem; padding: 2rem 4rem;">YES! I WANT THE COMPLETE SYSTEM</a>
+                
+                <p style="margin-top: 2rem; font-size: 0.9rem; color: #666666;">Secure payment • 256-bit SSL encryption • Instant access</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">Zero to Launch</div>
+            <p class="body-text" style="color: #ffffff; margin-bottom: 2rem;">The proven system for building profitable websites in 30 days</p>
+            <div style="border-top: 2px solid #333333; padding-top: 2rem;">
+                <p>&copy; 2025 Zero to Launch. All rights reserved. | <a href="#" style="color: #ffff00;">Terms</a> | <a href="#" style="color: #ffff00;">Privacy</a> | <a href="#" style="color: #ffff00;">Support</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Urgency Banner -->
+    <div class="urgency-banner" id="urgencyBanner">
+        🔥 LIMITED TIME: Save $1,000 - Only 247 Spots Left at This Price! 🔥
+    </div>
+
+    <script>
+        function toggleModule(module) {
+            const isActive = module.classList.contains('active');
+            
+            // Close all modules
+            document.querySelectorAll('.module').forEach(m => {
+                m.classList.remove('active');
+                m.querySelector('.module-toggle').textContent = '+';
+            });
+            
+            // Open clicked module if it wasn't already active
+            if (!isActive) {
+                module.classList.add('active');
+                module.querySelector('.module-toggle').textContent = '−';
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Hormozi-style scroll effects
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.borderBottomWidth = '5px';
+            } else {
+                header.style.background = '#ffffff';
+                header.style.borderBottomWidth = '3px';
+            }
+        });
+
+        // Urgency banner interaction
+        let urgencyCount = 247;
+        setInterval(function() {
+            if (Math.random() > 0.7) {
+                urgencyCount--;
+                if (urgencyCount < 180) urgencyCount = 247;
+                document.getElementById('urgencyBanner').innerHTML = 
+                    `🔥 LIMITED TIME: Save $1,000 - Only ${urgencyCount} Spots Left at This Price! 🔥`;
+            }
+        }, 10000);
+
+        // Add Hormozi-style entrance animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for entrance effects
+        document.querySelectorAll('.module, .bonus-item, .value-stack').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Add click tracking for CTA buttons
+        document.querySelectorAll('.cta-button, .cta-button-yellow').forEach(button => {
+            button.addEventListener('click', function() {
+                // Track conversion event
+                console.log('CTA clicked:', this.textContent);
+            });
+        });
+    </script>
+</body>
+</html>
